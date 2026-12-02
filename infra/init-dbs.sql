@@ -1,0 +1,4 @@
+CREATE DATABASE users_db;
+CREATE DATABASE catalog_db;
+CREATE DATABASE list_db;
+CREATE DATABASE rating_db;
